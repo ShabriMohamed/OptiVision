@@ -1,0 +1,60 @@
+# OptiVision - Security & Sensitive Files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Database Configuration & Credentials
+config/database.php
+config/config.php
+.env
+*.sql
+database_backup.sql
+
+# User Uploaded Files & Media
+assets/uploads/
+uploads/
+temp_uploads/
+prediction_*.jpg
+prediction_*.jpeg
+prediction_*.png
+*.gif
+*.bmp
+
+# IDE & Development Tools
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies (if any)
+node_modules/
+vendor/
+composer.lock
+
+# Temporary & Cache Files
+tmp/
+temp/
+cache/
+*.cache
+*.bak
+*.backup
+
+# Sensitive & Security Files
+*.pem
+*.key
+*.cert
+secrets.txt
+private_keys/
+ssl_certificates/
+
+# Log Files
+error.log
+access.log
+debug.log
